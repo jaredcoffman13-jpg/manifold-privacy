@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manifold — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; color: #1c1c1e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6ea; background: #16181c; } a { color: #E77A2A; } .box { background: #22252b; } }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 2.2rem 0 .5rem; }
+  .updated { color: #8a8a8e; font-size: .95rem; margin-bottom: 1.6rem; }
+  a { color: #BF5700; }
+  .box { background: #f5f2ee; border-radius: 12px; padding: 16px 20px; margin: 1.2rem 0; }
+  ul { padding-left: 1.3em; }
+  li { margin: .35em 0; }
+  code { background: rgba(128,128,128,.18); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 3rem; color: #8a8a8e; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>Manifold — Privacy Policy</h1>
+<div class="updated">Last updated: July 2026</div>
+
+<p>Manifold is a car-maintenance app. This policy explains what data the app handles
+and where it goes. It is written to be read, not to be clever.</p>
+
+<div class="box">
+  <strong>The short version:</strong> Manifold keeps your data on your device and in
+  <em>your</em> private Apple iCloud. We — the developer — don't have a server that
+  stores your information, we don't run analytics or ads, we don't track you, and you
+  don't create an account with us. The only time data leaves your device is when
+  <em>you</em> choose to use a feature that talks to a third party (your car's
+  connection service, or Apple for a purchase), described below.
+</div>
+
+<h2>Who we are</h2>
+<p>Manifold is developed by an independent developer ("we," "us"). You can reach us at
+the email at the bottom of this page.</p>
+
+<h2>What information Manifold handles</h2>
+<p>You enter and the app stores information about your vehicles and their upkeep, such as:</p>
+<ul>
+  <li>Vehicle details (nickname, make, model, year, VIN, odometer) and an optional photo of the car</li>
+  <li>Components you track and their wear, service intervals, and rotation/seasonal sets</li>
+  <li>Service history — dates, mileage, costs, notes, and any receipts or documents you attach</li>
+  <li>App settings (units, reminders)</li>
+</ul>
+
+<h2>Where that information lives</h2>
+<ul>
+  <li><strong>On your device.</strong> Everything above is stored locally on your iPhone.</li>
+  <li><strong>In your private iCloud.</strong> If your device has iCloud enabled, this
+  data syncs across your own Apple devices through Apple's iCloud (CloudKit private
+  database). It is stored in <em>your</em> iCloud account under Apple's control — we
+  cannot see it. See Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</li>
+</ul>
+
+<h2>OBD-II diagnostics (free)</h2>
+<p>If you connect a Bluetooth OBD-II adapter, Manifold reads diagnostic information from
+your car — trouble codes, live sensor data, and the distance counter it uses to update
+your odometer. This happens locally between your phone and the adapter. <strong>None of
+this diagnostic data is sent to us or to any third party.</strong></p>
+
+<h2>Connect Car (optional, paid)</h2>
+<p>If you buy the Connect Car feature and link your vehicle, Manifold uses
+<a href="https://smartcar.com/">Smartcar</a> to read your car's odometer directly from
+the carmaker, without a dongle. When you use it:</p>
+<ul>
+  <li>You sign in to your carmaker/Smartcar account in a secure web view. We never see or
+  store your carmaker password.</li>
+  <li>Manifold receives access tokens that let it read your vehicle info, VIN, and
+  odometer. Those tokens are stored in your device's Keychain and are used only to fetch
+  the odometer.</li>
+  <li>To keep the connection secure, token exchange and renewal pass through a small
+  server we operate (a Cloudflare Worker). That server relays the request to Smartcar and
+  returns the result — it does <strong>not</strong> store your tokens or vehicle data.</li>
+  <li>The vehicle data we retrieve (odometer, VIN, vehicle info) is stored the same way as
+  the rest of your data — on your device and in your private iCloud.</li>
+</ul>
+<p>Smartcar and your carmaker process data under their own policies — see Smartcar's
+<a href="https://smartcar.com/privacy">privacy policy</a>. You can disconnect at any time
+in the app, which stops future access, and you can also revoke Manifold's access from your
+Smartcar or carmaker account.</p>
+
+<h2>Purchases</h2>
+<p>Connect Car is a one-time in-app purchase handled entirely by Apple. Apple processes
+the payment; we do not receive or store your payment details. We only receive from Apple
+the confirmation that the purchase is valid.</p>
+
+<h2>What we do <em>not</em> do</h2>
+<ul>
+  <li>No accounts, logins, or profiles with us.</li>
+  <li>No analytics, advertising, or tracking SDKs.</li>
+  <li>No selling or sharing of your information. There is nothing to sell — we don't
+  collect it centrally.</li>
+</ul>
+
+<h2>Notifications</h2>
+<p>If you enable maintenance reminders, Manifold schedules local notifications on your
+device. These are generated on-device and are not sent through us.</p>
+
+<h2>Security &amp; retention</h2>
+<p>Connection tokens are stored in the device Keychain (device-only). Your maintenance
+data is retained until you delete it. You can delete a vehicle, a record, or an
+attachment in the app, or remove all app data by deleting the app; iCloud copies are
+governed by your Apple account settings.</p>
+
+<h2>Children</h2>
+<p>Manifold is not directed to children under 13 and does not knowingly collect
+information from them.</p>
+
+<h2>Your rights (CCPA / GDPR)</h2>
+<p>Because your data lives on your device and in your own iCloud rather than on our
+servers, you already hold and control it directly. If you have questions about your data
+or these rights, contact us at the email below.</p>
+
+<h2>Third-party services</h2>
+<ul>
+  <li><strong>Apple iCloud</strong> — sync and storage of your data in your account.</li>
+  <li><strong>Smartcar</strong> and your <strong>carmaker</strong> — only if you use Connect Car.</li>
+  <li><strong>Cloudflare</strong> — hosts the small, stateless token-relay server for Connect Car.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If this policy changes, we'll update the date at the top and post the new version at
+this URL.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy? Email <a href="mailto:jcappworks@gmail.com">jcappworks@gmail.com</a>.</p>
+
+<footer>Manifold — car maintenance &amp; OBD-II diagnostics.</footer>
+
+</body>
+</html>
