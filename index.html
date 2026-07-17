@@ -88,10 +88,27 @@ the carmaker, without a dongle. When you use it:</p>
 in the app, which stops future access, and you can also revoke Manifold's access from your
 Smartcar or carmaker account.</p>
 
-<h2>Purchases</h2>
-<p>Connect Car is a one-time in-app purchase handled entirely by Apple. Apple processes
-the payment; we do not receive or store your payment details. We only receive from Apple
-the confirmation that the purchase is valid.</p>
+<h2>Parts search (optional)</h2>
+<p>If you use "Find this Part to Buy," the search text you enter (for example a part
+name or your car's year, make, and model) is sent through our small server to
+<a href="https://trychannel3.com/">Channel3</a>, a product-search service, to return
+matching products. The query is processed to return results and is not attached to any
+account or identity — Manifold has no accounts, and we don't store your searches.
+Product links may be affiliate links: if you buy something after tapping one, we may
+earn a commission from the retailer at no extra cost to you. See Channel3's
+<a href="https://trychannel3.com/privacy">privacy policy</a>.</p>
+
+<h2>Recall check (optional)</h2>
+<p>If you use "Check Recalls," the app sends your vehicle's year, make, and model (never
+the VIN) to the U.S. government's public NHTSA recalls API to look up open recalls. This
+is a standard public lookup, not tied to you.</p>
+
+<h2>Purchases &amp; subscriptions</h2>
+<p>Connect Car is offered as an auto-renewable subscription ("Manifold Connect"), billed
+through Apple. Apple processes the payment and manages renewal and cancellation; we do
+not receive or store your payment details. The app only receives from Apple the
+confirmation that a subscription is active. You can manage or cancel anytime in
+Settings&nbsp;&rsaquo;&nbsp;Apple&nbsp;Account&nbsp;&rsaquo;&nbsp;Subscriptions.</p>
 
 <h2>What we do <em>not</em> do</h2>
 <ul>
@@ -124,7 +141,9 @@ or these rights, contact us at the email below.</p>
 <ul>
   <li><strong>Apple iCloud</strong> — sync and storage of your data in your account.</li>
   <li><strong>Smartcar</strong> and your <strong>carmaker</strong> — only if you use Connect Car.</li>
-  <li><strong>Cloudflare</strong> — hosts the small, stateless token-relay server for Connect Car.</li>
+  <li><strong>Channel3</strong> — only if you use parts search; processes your search text to return products.</li>
+  <li><strong>NHTSA</strong> (U.S. government) — only if you use the recall check; receives year/make/model.</li>
+  <li><strong>Cloudflare</strong> — hosts the small, stateless relay server used by Connect Car and parts search.</li>
 </ul>
 
 <h2>Changes</h2>
